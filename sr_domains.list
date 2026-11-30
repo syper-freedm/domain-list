@@ -18,6 +18,8 @@ DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,live.com
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msftauth.net
+DOMAIN-SUFFIX,microsoftpersonalcontent.com
+DOMAIN-SUFFIX,sharepointonline.com
 
 # === Grok / xAI ===
 DOMAIN-SUFFIX,grok.com
