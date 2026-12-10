@@ -274,3 +274,4 @@ DOMAIN-SUFFIX,bcebos.com
 
 # === библиотеки / зависимости ===
 DOMAIN-SUFFIX,pypi.org
+DOMAIN-SUFFIX,pythonhosted.org
