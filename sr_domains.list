@@ -273,6 +273,6 @@ DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bcebos.com
 
 # === библиотеки / зависимости ===
-DOMAIN-SUFFIX,pypi.org
-DOMAIN-SUFFIX,pythonhosted.org
-DOMAIN-SUFFIX,astral.sh
+# DOMAIN-SUFFIX,pypi.org
+# DOMAIN-SUFFIX,pythonhosted.org
+# DOMAIN-SUFFIX,astral.sh
