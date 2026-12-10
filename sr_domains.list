@@ -271,3 +271,6 @@ DOMAIN-SUFFIX,byteimg.com
 DOMAIN-SUFFIX,byted-static.com
 DOMAIN-SUFFIX,bdstatic.com
 DOMAIN-SUFFIX,bcebos.com
+
+# === библиотеки / зависимости ===
+DOMAIN-SUFFIX,pypi.org
