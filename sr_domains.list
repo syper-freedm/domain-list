@@ -246,6 +246,7 @@ DOMAIN-SUFFIX,r2.dev
 DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,buildwithfern.com
+DOMAIN-SUFFIX,hosthatch.com
 
 # === документация ===
 DOMAIN-SUFFIX,mintlify.app
