@@ -181,6 +181,9 @@ DOMAIN-SUFFIX,todoist.net
 DOMAIN-SUFFIX,miro.com
 DOMAIN-SUFFIX,grammarly.com
 DOMAIN-SUFFIX,mindmap.so
+DOMAIN-SUFFIX,ganttpro.com
+DOMAIN-SUFFIX,capterra.com
+DOMAIN-SUFFIX,monday.com
 
 # === автоматизация ===
 DOMAIN-SUFFIX,make.com
