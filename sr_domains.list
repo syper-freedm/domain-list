@@ -2,7 +2,7 @@
 # Source: https://raw.githubusercontent.com/syper-freedm/domain-list/refs/heads/main/sr_domains.list
 
 # === Copilot / Microsoft ===
-# copilot.microsoft.com покрыт microsoft.com; ранний PROXY стоит в sr.conf и sr_cor.conf
+# copilot.microsoft.com покрыт microsoft.com
 # аккаунт, Microsoft 365 и вход: регион сессии
 DOMAIN-SUFFIX,microsoft.com
 DOMAIN-SUFFIX,cloud.microsoft
@@ -110,7 +110,6 @@ DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,pscp.tv
 
 # === соцсети / новости ===
-DOMAIN-SUFFIX,fb.com
 DOMAIN-SUFFIX,linkedin.com
 DOMAIN-SUFFIX,licdn.com
 DOMAIN-SUFFIX,themoscowtimes.com
