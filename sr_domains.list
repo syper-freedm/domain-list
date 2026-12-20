@@ -1,9 +1,6 @@
 # Custom proxy domains (not covered by community list)
 # Source: https://raw.githubusercontent.com/syper-freedm/domain-list/refs/heads/main/sr_domains.list
 
-# === своё / служебное ===
-DOMAIN-SUFFIX,sypermini.com
-
 # === Copilot / Microsoft ===
 # copilot.microsoft.com покрыт microsoft.com; ранний PROXY стоит в sr.conf и sr_cor.conf
 # аккаунт, Microsoft 365 и вход: регион сессии
