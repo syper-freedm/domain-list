@@ -13,6 +13,7 @@ DOMAIN-SUFFIX,azurefd.net
 DOMAIN-SUFFIX,azurewebsites.net
 DOMAIN-SUFFIX,microsoftonline.com
 DOMAIN-SUFFIX,live.com
+DOMAIN-SUFFIX,hotmail.com
 DOMAIN-SUFFIX,msauth.net
 DOMAIN-SUFFIX,msftauth.net
 DOMAIN-SUFFIX,microsoftpersonalcontent.com
@@ -139,6 +140,8 @@ DOMAIN-SUFFIX,loom.com
 DOMAIN-SUFFIX,s3.eu-west-1.amazonaws.com
 DOMAIN-SUFFIX,s3.dualstack.eu-west-1.amazonaws.com
 DOMAIN-SUFFIX,icloud-content.com
+# swallow.apple.com резолвится в AWS (13.50.x.x / 54.217.x.x), на DIRECT в РФ 100% таймаутов
+DOMAIN,swallow.apple.com
 
 # === Google (логин, API, статика, реклама) ===
 # доменная зона .google
