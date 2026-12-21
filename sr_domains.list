@@ -96,6 +96,9 @@ DOMAIN-SUFFIX,devin.ai
 DOMAIN-SUFFIX,codeium.com
 DOMAIN-SUFFIX,visualstudio.com
 DOMAIN-SUFFIX,vsassets.io
+DOMAIN-SUFFIX,vscode-sync.trafficmanager.net
+DOMAIN-SUFFIX,vscode.dev
+DOMAIN-SUFFIX,vscode-cdn.net
 DOMAIN-SUFFIX,electronjs.org
 
 # === Git / DevOps / пакеты ===
