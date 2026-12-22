@@ -7,6 +7,7 @@
 # 2. Разрешаем публикуемые файлы
 !sr_domains.list
 !sr.conf
+!sr-reg.conf
 !README.md
 !shadowrocket.md
 
