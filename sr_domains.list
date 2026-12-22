@@ -163,6 +163,7 @@ DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,gvt1.com
 DOMAIN-SUFFIX,gvt2.com
 DOMAIN-SUFFIX,google.ru
+DOMAIN-SUFFIX,google.nl
 # основная сеть Google (поиск, аккаунты, Gemini, API)
 IP-ASN,15169
 # Google Cloud (облачная инфраструктура, часть сервисов Google)
@@ -206,6 +207,7 @@ DOMAIN-SUFFIX,redshieldvpn.com
 DOMAIN-SUFFIX,cryptomator.org
 DOMAIN-SUFFIX,axcrypt.net
 DOMAIN-SUFFIX,lookip.net
+DOMAIN-SUFFIX,ipify.org
 
 # === утилиты / сервисы ===
 DOMAIN-SUFFIX,letteros.com
