@@ -145,6 +145,8 @@ DOMAIN-SUFFIX,s3.dualstack.eu-west-1.amazonaws.com
 DOMAIN-SUFFIX,icloud-content.com
 # swallow.apple.com резолвится в AWS (13.50.x.x / 54.217.x.x), на DIRECT в РФ 100% таймаутов
 DOMAIN,swallow.apple.com
+# guzzoni.apple.com (Siri) резолвится в AWS (13.50.180.192), на DIRECT в РФ 100% таймаутов (17/17 по логам 2026-12-22)
+DOMAIN,guzzoni.apple.com
 
 # === Google (логин, API, статика, реклама) ===
 # доменная зона .google
