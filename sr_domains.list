@@ -262,6 +262,8 @@ DOMAIN-SUFFIX,web.app
 DOMAIN-SUFFIX,firebaseapp.com
 DOMAIN-SUFFIX,buildwithfern.com
 DOMAIN-SUFFIX,hosthatch.com
+DOMAIN-SUFFIX,spartanhost.net
+DOMAIN-SUFFIX,spartanhost.org
 
 # === документация ===
 DOMAIN-SUFFIX,mintlify.app
