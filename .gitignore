@@ -13,3 +13,6 @@
 
 # 3. Сам .gitignore тоже нужен в репозитории
 !.gitignore
+
+# Локальный корпоративный профиль Shadowrocket
+/sr-cor-reg.conf
