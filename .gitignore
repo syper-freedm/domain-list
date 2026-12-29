@@ -1,18 +1,7 @@
-# Белый список: по умолчанию игнорируем всё,
-# затем точечно разрешаем только те файлы, которые публикуются на GitHub.
-
-# 1. Игнорируем всё
+# Игнорируем всё
 *
 
-# 2. Разрешаем публикуемые файлы
-!sr_domains.list
-!sr.conf
-!sr-reg.conf
-!README.md
-!shadowrocket.md
-
-# 3. Сам .gitignore тоже нужен в репозитории
-!.gitignore
-
-# Локальный корпоративный профиль Shadowrocket
-/sr-cor-reg.conf
+# Выгружаем в Git
+!srocket-reg.conf
+!srocket-domains.list
+!srocket-domains.conf
